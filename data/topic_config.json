@@ -1,0 +1,56 @@
+{
+  "认知升级与世界模型": {
+    "description": "独立思考、验证现实、持续迭代自己的世界模型",
+    "serves": [
+      "cognition"
+    ]
+  },
+  "财富顺序与价值创造": {
+    "description": "欲望控制→稀缺性→现金流→资产的正确财富顺序",
+    "serves": [
+      "wealth"
+    ]
+  },
+  "投资交易与市场心性": {
+    "description": "交易是与自己博弈；纪律、止损与认知压力测试",
+    "serves": [
+      "investing"
+    ]
+  },
+  "人性关系与边界": {
+    "description": "识人、边界、拒绝讨好、关系本质是价值交换",
+    "serves": [
+      "relationships"
+    ]
+  },
+  "成长自律与注意力": {
+    "description": "目标单一、延迟满足、注意力即最大资产",
+    "serves": [
+      "growth"
+    ]
+  },
+  "AI与工具工作流": {
+    "description": "多模型协作工作流，不当「最强模型」迷信",
+    "serves": [
+      "ai"
+    ]
+  },
+  "教育育儿与原生家庭": {
+    "description": "尊重感受、内驱力、原生家庭与育儿观察",
+    "serves": [
+      "parenting"
+    ]
+  },
+  "社会文明与制度": {
+    "description": "现代化顺序、市场与制度边界、文明对弱者的态度",
+    "serves": [
+      "society"
+    ]
+  },
+  "自由独立与心定修行": {
+    "description": "独处、零期待、情绪稳定与心定修行",
+    "serves": [
+      "freedom"
+    ]
+  }
+}

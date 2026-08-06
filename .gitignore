@@ -1,0 +1,11 @@
+.DS_Store
+**/.DS_Store
+*.tmp.json
+data/all-original-tweets.tmp.json
+data/scrape_progress.json
+data/x_tool_inbox.jsonl
+data/API.json
+data/API.json.new
+__pycache__/
+*.pyc
+.venv/
