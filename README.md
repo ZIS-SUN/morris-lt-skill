@@ -1,5 +1,7 @@
 # morris-lt（定稿 v2 · 人话）
 
+**Repo:** https://github.com/ZIS-SUN/morris-lt-skill
+
 Morris (@Morris_LT) 方法论 skill。  
 **主打：说人话、人性、底层原理。** 行情与币文只作心性案例。
 
@@ -55,7 +57,7 @@ data/v2_team/            # agent 蒸馏中间产物
 
 ```bash
 # 克隆后装到用户 skill 目录
-git clone <your-repo-url> morris-lt
+git clone https://github.com/ZIS-SUN/morris-lt-skill.git morris-lt
 ln -sfn "$(pwd)/morris-lt" ~/.grok/skills/morris-lt
 ```
 
